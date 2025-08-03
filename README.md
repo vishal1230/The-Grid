@@ -101,7 +101,7 @@ A full-stack social networking platform built with the MERN stack, featuring use
 
 1. **Clone the repository**
     ```
-    git clone https://github.com/Sachins0/the-grid.git
+    git clone https://github.com/vishal1230/the-grid.git
     cd the-grid-platform
     ```
 
@@ -300,9 +300,7 @@ Use the provided curl commands or tools like Postman to test API endpoints.
 ## 👨‍💻 Author
 
 **Your Name**
-- GitHub: [@Sachins0](https://github.com/Sachins0)
-- LinkedIn: [itsSachins0](https://www.linkedin.com/in/itsSachins0/)
-- Email: sachins.ssingh0@gmail.com
+- GitHub: [@vishal1230](https://github.com/vishal1230)
 
 ## 🙏 Acknowledgments
 
